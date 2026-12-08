@@ -40,7 +40,7 @@ function Contact(){
                 <p className="contact-intro">
                     I'm open to oppurtunities and would love to connect. Feel free to reach out!
                 </p>
-                <form className="contact-form" name="contact" method="POST" data-netlify="true" onClick={handleSubmit}>
+                <form className="contact-form" name="contact" method="POST" data-netlify="true" onSubmit={handleSubmit}>
                     <input type="hidden" name="form-name" value="contact"/>
                     <div className="form-group">
                         <label htmlFor="examplenameinput" className="form-label">Your Name</label>
@@ -48,7 +48,7 @@ function Contact(){
                     </div>
                     <div className="form-group">
                         <label htmlFor="exampleemailinput" className="form-label">Your Email</label>
-                        <input type="text" id="exampleemailinput" className="form-control" name="email" placeholder="Enter Your Email" required />
+                        <input type="email" id="exampleemailinput" className="form-control" name="email" placeholder="Enter Your Email" required />
                     </div>
                     <div className="form-group">
                         <label htmlFor="examplesubjectinput" className="form-label">Subject</label>
