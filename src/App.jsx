@@ -25,6 +25,7 @@ function App() {
       duration: 1000,
       once: false,
       offset: 100,
+      
     });
   },[])
 

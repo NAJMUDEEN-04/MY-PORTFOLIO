@@ -1,3 +1,7 @@
+*{
+    box-sizing: border-box;
+}
+
 #tsparticles{
     position: fixed;
     inset: 0;
@@ -5,13 +9,21 @@
     z-index: 0;
 }
 
+html,
 body{
+    width:100%;
+    max-width: 100%;
+    overflow-x: hidden;
     background: url('/Neon-Green-background.png');
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-position: center center;
     color: white;
+}
+
+.container-fluid{
+    width: 100%;
 }
 
 .navbar{
@@ -89,6 +101,7 @@ section{
     line-height: 1.7;
     font-size: 17px;
     margin-bottom: 30px;
+   
 }
 
 /* --------------PROFILE PIC---------------- */
@@ -103,6 +116,13 @@ section{
     box-shadow: 0 0 25px rgba(255, 255, 255, 0.8);
 }
 
+.home-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;  
+}
+
 @media (max-width: 576px){
     .profile-image{
         height : 140px;
@@ -111,7 +131,7 @@ section{
 }
 
 /* -------------ABOUT ME------------------- */
-.about{
+#about{
     min-height: 70vh;
     padding: 100px 20px;
 }
@@ -128,8 +148,11 @@ section{
 .about-content{
     font-size: 17px;
     line-height: 1.8;
-    margin-bottom: 20px;
+    margin: 0 auto;
     color: #CBD5E1;
+    max-width: 850px;
+    padding: 0 15px;
+    text-align: center;
 }
 
 @media (max-width:576px){
@@ -138,6 +161,7 @@ section{
     }
     .about-content{
         font-size: 15px;
+        text-align: left;
     }
 }
 
@@ -388,7 +412,7 @@ section{
 .tech-stack span{
     padding: 7px 12px;
     background-color: rgba(56, 189, 248, 0.12);
-    border: 1px solid rgba(56. 189, 248, 0.4);
+    border: 1px solid rgba(56, 189, 248, 0.4);
     border-radius: 20px;
     color: #388DFD;
     font-size: 13px;
@@ -517,6 +541,13 @@ section{
     }
     .contact-intro{
         font-size: 15px;
+    }
+    .social-links{
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    .contact-form{
+        padding: 20px;
     }
 }
 

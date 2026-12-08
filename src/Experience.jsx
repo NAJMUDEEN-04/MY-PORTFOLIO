@@ -2,7 +2,7 @@ function Experience(){
     return(
         <>
         <section id="experience" className="experience-section">
-            <div className="container" data-aos="flip-up">
+            <div className="container" data-aos="fade-up">
                 <h2 className="section-title text-white">Internship and Certifications</h2>
                 <div className="experience-container">
                     <div className="experience-card">

@@ -3,8 +3,8 @@ function Education(){
         <>
         <section id="education" className="education-section">
             <div className="container">
-                <h2 className="section-title text-white" data-aos = "fade-right">Education</h2>
-                <div data-aos="fade-left">
+                <h2 className="section-title text-white" data-aos = "fade-up">Education</h2>
+                <div data-aos="fade-up">
                     <div className="education-card">
                         <h3>Bachelor of Engineering (B.E.)</h3>
                         <h4>Computer Science and Engineering</h4>
@@ -16,7 +16,7 @@ function Education(){
                     </div>
                 </div>
                 
-                <div data-aos = "fade-right">
+                <div data-aos = "fade-up">
                     <div className="education-card" >
                         <h3>HSC</h3>
                         <p>Everwin Matriculation Higher Secondary School, Chennai</p>
@@ -27,7 +27,7 @@ function Education(){
                     </div>
                 </div>
                 
-                <div data-aos = "fade-left">
+                <div data-aos = "fade-up">
                     <div className="education-card" >
                         <h3>SSLC</h3>
                         <p>Everwin Matriculation Higher Secondary School, Chennai</p>

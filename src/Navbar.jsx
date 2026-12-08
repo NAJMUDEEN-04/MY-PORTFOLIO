@@ -4,7 +4,7 @@ function Navbar(){
         <>
         <nav className="navbar navbar-expand-lg fixed-top">
             <div className="container-fluid px-3 px-lg-3">
-                <a href="" className="navbar-brand text-white fw-bold">NAJMUDEEN SAIT M</a>
+                <a href="#home" className="navbar-brand text-white fw-bold">NAJMUDEEN SAIT M</a>
                 <button className="navbar-toggler bg-light"
                  type="button" data-bs-toggle="collapse"
                  data-bs-target="#navbarMenu"

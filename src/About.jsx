@@ -2,7 +2,7 @@ function About(){
     return(
         <>
         <section id="about">
-            <div className="container" data-aos="fade-right">
+            <div className="container" data-aos="fade-up">
                 <h2 className="section-title text-white">About Me</h2>
                 <div className="about-content" >
                     <p>I am a Computer Science Engineering graduate
